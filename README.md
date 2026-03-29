@@ -1,4 +1,4 @@
-# 🌐 NONET - Decentralized Mesh Network for Offline Blockchain Transactions
+# 🌐 MeshPay - Decentralized Mesh Network for Offline Blockchain Transactions
 
 > **Revolutionary application enabling cryptocurrency transactions through Bluetooth Low Energy mesh networking - no internet required!**
 
@@ -9,9 +9,9 @@
 
 ---
 
-## 🚀 What is NONET?
+## 🚀 What is MeshPay?
 
-NONET is a groundbreaking mobile application that enables **offline cryptocurrency transactions** using Bluetooth Low Energy (BLE) mesh networking. When you don't have internet access, NONET creates a peer-to-peer network with nearby devices, allowing your transaction to "hop" through multiple devices until it reaches someone with internet connectivity who can broadcast it to the blockchain.
+MeshPay is a groundbreaking mobile application that enables **offline cryptocurrency transactions** using Bluetooth Low Energy (BLE) mesh networking. When you don't have internet access, MeshPay creates a peer-to-peer network with nearby devices, allowing your transaction to "hop" through multiple devices until it reaches someone with internet connectivity who can broadcast it to the blockchain.
 
 ### ⚡ Key Features
 
@@ -45,14 +45,14 @@ Android Studio (for Android)
 1. **Clone the Repository**
 
    ```bash
-   git clone https://github.com/your-username/nonet.git
-   cd nonet
+   git clone https://github.com/your-username/meshpay.git
+   cd meshpay
    ```
 
 2. **Navigate to App Directory**
 
    ```bash
-   cd nonet-app-node
+   cd meshpay-app-node
    ```
 
 3. **Install Dependencies**
@@ -114,8 +114,8 @@ The app requires the following permissions to function:
 ## 📁 Repository Structure
 
 ```
-nonet/
-├── 📱 nonet-app-node/           # Main React Native application
+meshpay/
+├── 📱 meshpay-app-node/           # Main React Native application
 │   ├── app/                     # Expo Router pages
 │   │   ├── (tabs)/             # Tab-based navigation
 │   │   │   ├── index.tsx       # Home/Dashboard
@@ -175,7 +175,7 @@ Blockchain integration layer:
 
 ### How Mesh Networking Works
 
-NONET implements a custom protocol over Bluetooth Low Energy (BLE) to create a mesh network:
+MeshPay implements a custom protocol over Bluetooth Low Energy (BLE) to create a mesh network:
 
 #### 1. **Packet Structure**
 
@@ -255,7 +255,7 @@ Each device maintains a master state of all active messages:
 
 #### EIP-3009 Meta-Transactions
 
-NONET implements EIP-3009 for gasless transactions:
+MeshPay implements EIP-3009 for gasless transactions:
 
 ```solidity
 function transferWithAuthorization(
@@ -293,7 +293,7 @@ function transferWithAuthorization(
 ### 3. **Mesh Broadcasting**
 
 - Transaction fragments broadcast via BLE
-- Nearby NONET devices automatically relay
+- Nearby MeshPay devices automatically relay
 - Continues until reaching internet-connected device
 
 ### 4. **Blockchain Submission**
@@ -338,7 +338,7 @@ The BLE protocol can be modified in `utils/bleUtils.ts`:
 
 ### UI Customization
 
-NONET uses a modern design system (`components/NeoBrutalismComponents.tsx`):
+MeshPay uses a modern design system (`components/NeoBrutalismComponents.tsx`):
 
 - Clean typography
 - Intuitive color scheme

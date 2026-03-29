@@ -1,18 +1,15 @@
 {
   "expo": {
-    "name": "nonet-app-node",
-    "slug": "nonet-app-node",
+    "name": "MeshPay",
+    "slug": "meshpay-app",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/images/icon.png",
-    "scheme": "nonetappnode",
+    "scheme": "meshpay",
     "userInterfaceStyle": "automatic",
     "newArchEnabled": true,
     "android": {
-      "package": "com.nonet.app",
-      "compileSdkVersion": 34,
-      "targetSdkVersion": 34,
-      "minSdkVersion": 21,
+      "package": "com.meshpay.app",
       "adaptiveIcon": {
         "backgroundColor": "#E6F4FE",
         "foregroundImage": "./assets/images/android-icon-foreground.png",
@@ -46,7 +43,9 @@
             "backgroundColor": "#000000"
           }
         }
-      ]
+      ],
+      "expo-font",
+      "expo-web-browser"
     ],
     "experiments": {
       "typedRoutes": true,
@@ -59,7 +58,7 @@
       }
     },
     "ios": {
-      "bundleIdentifier": "com.nonet.app"
+      "bundleIdentifier": "com.meshpay.app"
     }
   }
 }
